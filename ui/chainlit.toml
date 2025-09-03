@@ -1,0 +1,5 @@
+[project]
+name = "RecipeLLM-LLaMA-3.2-3B"
+description = "Predicts the best antibiotics for given patient details."
+logo = "public/logo_dark.png"
+favicon = "public/favicon.png"
